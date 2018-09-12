@@ -2,4 +2,5 @@
 
 上から順番に読めばOK！
 
+- [Gitコミットルール](https://github.com/nekochans/nekochans/wiki/Rules-of-Git-commit)
 - [PR作成ルール](https://github.com/nekochans/nekochans/wiki/Create-Pull-Request-Rule)
