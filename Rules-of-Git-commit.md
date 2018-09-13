@@ -9,8 +9,6 @@ GitRepositoryにコミットする時のルール
 最低限以下の記述を行っておこう！
 
 ```
-[branch "master"]
-        merge = refs/heads/master
 [user]
         name = keitakn
         email = keita.koga.work@gmail.com
