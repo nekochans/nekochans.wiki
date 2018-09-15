@@ -4,6 +4,8 @@ GitHubのissueの書き方サンプル。
 
 # ストーリー
 
+（参考）https://github.com/nekochans/redux-next-boilerplate/issues/23
+
 ## Doneの定義
 [required]
 ストーリーの完了条件を箇条書きで記載する
