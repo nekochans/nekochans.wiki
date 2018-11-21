@@ -91,12 +91,12 @@ WIPはWork in progressの頭文字を取った略語である。
 
 `Create Pull Request` で作成しよう🐱！
 
-作成したPRはこんな感じ↓
+作成したPRはこんな感じです↓
 
-https://github.com/nekochans/redux-next-boilerplate/pull/20
+https://github.com/team-shirofune/shirofune-terraform/pull/15
 
 ZenHubのボード上で見るとちゃんとissueとPRが紐付いている事が確認出来る。
 
 <img width="297" alt="step4" src="https://user-images.githubusercontent.com/11032365/45305940-5acd0280-b556-11e8-8670-b6f796b8f007.png">
 
-後はワークフローに従って、開発を進めていく、ワークフローに関してはここではなく別のページに記載する。
+後はワークフローに従って、開発を進めていきます。ワークフローに関してはここではなく別のページに記載します。
