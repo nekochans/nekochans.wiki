@@ -69,12 +69,15 @@ PRを作成するとPRテンプレートが表示されるのでテンプレー�
 
 ここで重要な点は2つある。
 
-### PRタイトルに `[WIP]` を付ける
+### PRタイトルに `[WIP]` を付ける（今はDraft Pull Requestがあるのでそれを使う）
 
 WIPはWork in progressの頭文字を取った略語である。
 このPRはまだ作業中なのでレビュー対象外だよと周りに示す為、このような頭文字を付ける。
 
 ![step3-2](https://user-images.githubusercontent.com/11032365/45304903-1f313900-b554-11e8-9c19-e042ef337c7a.png)
+
+#### 重要情報追記
+2019年2月19日に [Draft Pull Request](https://github.blog/jp/2019-02-19-introducing-draft-pull-requests/) 機能がリリースされたので今後はこの機能を利用するのが良さそう。
 
 ### `Connect with an issue` でPRをissueに関連付ける
 
