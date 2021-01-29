@@ -96,7 +96,7 @@ WIPはWork in progressの頭文字を取った略語である。
 
 作成したPRはこんな感じです↓
 
-https://github.com/team-shirofune/shirofune-terraform/pull/15
+https://github.com/nekochans/redux-next-boilerplate/pull/20
 
 ZenHubのボード上で見るとちゃんとissueとPRが紐付いている事が確認出来る。
 
