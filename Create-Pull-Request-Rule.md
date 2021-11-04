@@ -10,20 +10,20 @@ PR作成ルールを記載。
 
 対象のissueを元にしてブランチを作成する。
 
-例えばこの課題、`#16` なので `feature/16` がブランチ名のPrefixとなる。
-1つのissueに複数のPRが紐づく可能性もある。その為、`feature/16/add-redux-logger` のように命名する。
+例えばこの課題、`#16` なので `feature/issue16` がブランチ名のPrefixとなる。
+1つのissueに複数のPRが紐づく可能性もある。その為、`feature/issue16/add-redux-logger` のように命名する。
 
 課題のタイプは大きく分けて2つある。ストーリー、バグである。
 
-ストーリーの場合は `feature/{issueNumber}/{value}` のようにブランチ名が命名されるが、バグの場合は `bugfix/{issueNumber}/{value}` となる。
+ストーリーの場合は `feature/issue+{issueNumber}/{value}` のようにブランチ名が命名されるが、バグの場合は `bugfix/issue+{issueNumber}/{value}` となる。
 
 `{value}` の部分は分かりやすければ何でも良い。
 
 <img width="1060" alt="step1" src="https://user-images.githubusercontent.com/11032365/45303099-fa3ac700-b54f-11e8-88a4-6ea17a4e0f54.png">
 
 e.g.
-- `git branch feature/16/add-redux-logger`
-- `git checkout feature/16/add-redux-logger`
+- `git branch feature/issue16/add-redux-logger`
+- `git checkout feature/issue16/add-redux-logger`
 
 ## Step2 空コミットを行いPRを作成する
 
@@ -54,7 +54,7 @@ GitHubのissue番号をコミットに含めるとGitHubUI上から対象の課�
 空コミットにあえて任意の追加メッセージを入れる必要はないのでこのままコミット＆pushしてしまおう。
 
 ```
-git push -v --tags --set-upstream origin refs/heads/feature/16/add-redux-logger:refs/heads/feature/16/add-redux-logger
+git push -v --tags --set-upstream origin refs/heads/feature/issue16/add-redux-logger:refs/heads/feature/issue16/add-redux-logger
 ```
 
 ## Step3 [WIP] 状態のPRを作成する
