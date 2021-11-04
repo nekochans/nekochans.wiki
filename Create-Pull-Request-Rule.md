@@ -27,7 +27,7 @@ e.g.
 
 ### 2021年11月4日 追記
 
-`npm version patch` のように実行した際に `release/v1.0.0` のようなブランチ名だとコミットメッセージがおかしくなってしまうので、今後は `issue16` のように `issue+{issue番号}` とブランチ名を作成しないと [prepare-commit-msg](https://gist.github.com/keitakn/4a5e687496825fd81e3095d872e4bc7b) が反応しないように改修しました。
+`npm version patch` のように実行した際に `release/v1.0.0` のようなブランチ名だとコミットメッセージがおかしくなってしまうので、今後は `issue16` のように `issue+{issueNumber}` とブランチ名を作成しないと [prepare-commit-msg](https://gist.github.com/keitakn/4a5e687496825fd81e3095d872e4bc7b) が反応しないように改修しました。
 
 ## Step2 空コミットを行いPRを作成する
 
